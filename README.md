@@ -151,6 +151,29 @@ button is disabled there and the text box does the same job. The torch needs a
 device that exposes `torch` in its camera track capabilities — Android Chrome,
 mostly — and the button says so when it does not.
 
+## Dependencies per platform
+
+| | Use | Develop |
+|---|---|---|
+| **Linux** | any current browser; the microphone needs Chrome or Edge (above), typed text works everywhere | Python 3 for `tools/build_sw.py`; Pillow for `tools/make_icons.py` |
+| **macOS** | the same; Safari has the microphone too | the same, from Homebrew |
+| **Windows** | as on Linux | the same |
+
+A local copy: `python3 -m http.server 8000`, then http://localhost:8000 (the service worker runs on
+`localhost` as it does over https).
+
+```
+# Fedora (on an Atomic desktop, inside a toolbox)
+sudo dnf install python3 python3-pillow
+# Debian/Ubuntu
+sudo apt install python3 python3-pil
+# macOS, Homebrew
+brew install python pillow
+# Windows
+winget install --id Python.Python.3.13
+py -m pip install pillow
+```
+
 ## Keyboard
 
 <kbd>M</kbd> microphone · <kbd>F</kbd> fullscreen strobe · <kbd>Space</kbd> pause
