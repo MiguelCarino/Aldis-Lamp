@@ -6,6 +6,7 @@
 
 const I18N = {
     es: {
+        'JavaScript licence information': 'Información de licencias de JavaScript',
         // navbar greeting
         'Late shift.': 'Turno nocturno.',
         'Good morning.': 'Buenos días.',
@@ -148,6 +149,7 @@ const I18N = {
     },
 
     'pt-BR': {
+        'JavaScript licence information': 'Informações de licença do JavaScript',
         'Late shift.': 'Turno da noite.',
         'Good morning.': 'Bom dia.',
         'Good afternoon.': 'Boa tarde.',
@@ -284,6 +286,7 @@ const I18N = {
     },
 
     ja: {
+        'JavaScript licence information': 'JavaScriptのライセンス情報',
         'Late shift.': '夜勤です。',
         'Good morning.': 'おはようございます。',
         'Good afternoon.': 'こんにちは。',
@@ -420,6 +423,7 @@ const I18N = {
     },
 
     ru: {
+        'JavaScript licence information': 'Сведения о лицензиях JavaScript',
         'Late shift.': 'Ночная смена.',
         'Good morning.': 'Доброе утро.',
         'Good afternoon.': 'Добрый день.',
