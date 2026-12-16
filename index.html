@@ -36,6 +36,7 @@
      (shared across *.carino.systems) > localStorage > Gold & Black. -->
 <meta name="theme-color" content="#050505" id="carinoThemeColor">
 <script>
+// @license magnet:?xt=urn:btih:0b31508aeb0634b347b8270c7bee4d411b5d4109&dn=agpl-3.0.txt AGPL-3.0
 (function () {
   var d = document.documentElement, t = null;
   function pick(v) { return v === 'gold' ? 'gold' : (v === 'color' || v === 'colour') ? 'color' : null; }
@@ -48,6 +49,7 @@
   var meta = document.getElementById('carinoThemeColor');
   if (meta) meta.content = t === 'gold' ? '#050505' : (dark ? '#0e1420' : '#eef3fc');
 })();
+// @license-end
 </script>
 <link rel="stylesheet" href="fonts/carino-fonts.css">
 <link rel="stylesheet" href="carino-ui.css">
@@ -407,6 +409,10 @@ body.key-on .strobe .exit{opacity:0}
 <div data-carino-about hidden>
   <p><span><span data-i18n>Runs in your browser. Nothing you add here is uploaded.</span> <span class="pl-also" data-i18n>In Chrome, speech is recognised by Google’s servers unless the on-device pack is installed.</span></span></p>
 </div>
+<!-- The navbar's About window shows this in its Licence tab. -->
+<div data-carino-licence hidden>
+  <p class="cn-third"><span data-i18n>JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.</span> <a href="jslicense.html" rel="jslicense">jslicense.html</a></p>
+</div>
 
 <div class="app-actions" data-carino-actions>
   <button class="icon-btn" data-act="mic" data-priority="1" aria-pressed="false" aria-label="Microphone" title="Microphone" data-i18n-title="Microphone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v4"/></svg></button>
@@ -673,6 +679,7 @@ body.key-on .strobe .exit{opacity:0}
 </div>
 
 <script>
+// @license magnet:?xt=urn:btih:0b31508aeb0634b347b8270c7bee4d411b5d4109&dn=agpl-3.0.txt AGPL-3.0
 /* ============================================================
    Aldis Lamp — voice → Morse → light.
    Everything is local: speech goes through the browser's own
@@ -1968,6 +1975,7 @@ else init();
 // self-test drives instead of a camera.
 window.Aldis = { encode, timing, tables: TABLES, reverse: REVERSE, prosigns: PROSIGNS, state, tx, rx, rxStep, rxReset, enqueue, speech, refreshOnDevice };
 })();
+// @license-end
 </script>
 
 <script src="carino-navbar.js" data-app="Aldis" data-repo="Aldis-Lamp" data-license="AGPL-3.0" defer></script>
